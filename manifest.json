@@ -1,6 +1,6 @@
 {
-    "name": "admin_anime_pannel",
-    "short_name": "admin_anime_pannel",
+    "name": "admin_e_learning_pannel",
+    "short_name": "admin_e_learning_pannel",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
